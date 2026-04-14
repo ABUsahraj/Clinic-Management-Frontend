@@ -1,0 +1,40 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  user-select: none;
+}
+
+.iconWrap svg { display: block; }
+.sm  .iconWrap svg { width: 36px; height: 36px; }
+.md  .iconWrap svg { width: 46px; height: 46px; }
+.lg  .iconWrap svg { width: 60px; height: 60px; }
+
+.text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1;
+  gap: 2px;
+}
+
+.name {
+  font-family: 'Raleway', 'Cairo', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: -0.5px;
+}
+
+.arabic {
+  font-family: 'Cairo', sans-serif;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.light .name   { color: white; }
+.light .arabic { color: rgba(255,255,255,0.75); }
+
+.lg .name   { font-size: 1.85rem; }
+.lg .arabic { font-size: 0.85rem; }

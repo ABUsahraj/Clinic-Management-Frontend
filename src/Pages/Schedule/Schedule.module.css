@@ -1,0 +1,72 @@
+.page{padding-bottom:60px}
+.docBanner{background:var(--hero-grad);padding:36px 0;margin-bottom:36px}
+.docInfo{display:flex;align-items:center;gap:20px}
+.docAvatar{width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.2);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:800;flex-shrink:0;border:3px solid rgba(255,255,255,.4)}
+.docName{font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:4px}
+.docSpec{font-size:.88rem;color:rgba(255,255,255,.75);margin-bottom:8px}
+.docMeta{display:flex;gap:16px;font-size:.82rem;color:rgba(255,255,255,.8);flex-wrap:wrap}
+.feeTag{background:rgba(255,255,255,.15);padding:3px 10px;border-radius:var(--r-full);font-weight:700}
+
+.layout{display:grid;grid-template-columns:1fr 340px;gap:28px;align-items:start}
+@media(max-width:900px){.layout{grid-template-columns:1fr}}
+
+.picker{display:flex;flex-direction:column;gap:24px}
+.block{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);padding:24px}
+.blockTitle{font-size:.95rem;font-weight:800;color:var(--text-h);margin-bottom:16px}
+
+/* Days */
+.daysScroll{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.daysScroll::-webkit-scrollbar{display:none}
+.dayBtn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 14px;border:2px solid var(--border);border-radius:var(--r-md);background:var(--surface-2);cursor:pointer;min-width:64px;font-family:inherit;transition:var(--transition);flex-shrink:0}
+.dayBtn:hover:not(.dayDis){border-color:var(--primary)}
+.dayActive{background:var(--primary)!important;border-color:var(--primary)!important}
+.dayActive .dayLabel,.dayActive .dayNum,.dayActive .dayMonth{color:#fff!important}
+.dayDis{opacity:.35;cursor:not-allowed}
+.dayLabel{font-size:.68rem;font-weight:600;color:var(--text-muted)}
+.dayNum{font-size:1.1rem;font-weight:800;color:var(--text-h)}
+.dayMonth{font-size:.62rem;color:var(--text-muted)}
+
+/* Slots */
+.slotsGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+@media(max-width:480px){.slotsGrid{grid-template-columns:repeat(3,1fr)}}
+.slot{padding:11px 4px;border:1.5px solid var(--border);border-radius:var(--r-md);background:var(--surface-2);font-family:inherit;font-size:.82rem;font-weight:600;color:var(--text-p);cursor:pointer;transition:var(--transition);text-align:center;position:relative}
+.slot:hover:not(.slotBooked){border-color:var(--primary);color:var(--primary);background:var(--primary-pale)}
+.slotBooked{background:var(--surface-3);color:var(--text-muted);cursor:not-allowed;opacity:.6;text-decoration:line-through}
+.slotSel{background:var(--primary)!important;border-color:var(--primary)!important;color:#fff!important;box-shadow:0 2px 8px var(--primary-glow)}
+.slotX{position:absolute;top:2px;inset-inline-end:4px;font-size:.55rem;color:var(--danger)}
+.legend{display:flex;gap:16px;flex-wrap:wrap}
+.legItem{display:flex;align-items:center;gap:6px;font-size:.75rem;color:var(--text-muted)}
+.legDotAvail,.legDotBooked,.legDotSel{width:10px;height:10px;border-radius:2px}
+.legDotAvail{background:var(--surface-2);border:1.5px solid var(--border)}
+.legDotBooked{background:var(--surface-3);border:1.5px solid var(--border)}
+.legDotSel{background:var(--primary)}
+
+/* Summary card */
+.summary{position:sticky;top:90px}
+.summaryCard{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);padding:24px;box-shadow:var(--shadow-md)}
+.sumTitle{font-size:1rem;font-weight:800;color:var(--text-h);margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.sumRows{display:flex;flex-direction:column;gap:0}
+.sumRow{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--border-light);font-size:.86rem}
+.sumLabel{color:var(--text-muted);font-weight:500}
+.sumVal{font-weight:700;color:var(--text-h);text-align:end}
+.sumEmpty{color:var(--text-muted)!important;font-weight:400!important;font-style:italic}
+.feeColor{color:var(--primary)!important;font-weight:800!important}
+.confirmBtn{display:block;width:100%;margin-top:20px;padding:14px;border-radius:var(--r-full);background:var(--primary);color:#fff;font-weight:800;font-size:.95rem;border:none;cursor:pointer;transition:var(--transition);box-shadow:0 4px 16px var(--primary-glow);font-family:inherit}
+.confirmBtn:hover:not(:disabled){background:var(--primary-hover);transform:translateY(-1px)}
+.confirmBtn:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.sumHint{text-align:center;font-size:.75rem;color:var(--text-muted);margin-top:10px}
+
+/* Success */
+.successPage{min-height:80vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;background:var(--bg)}
+.successCard{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-2xl);padding:48px 36px;max-width:460px;width:100%;text-align:center;box-shadow:var(--shadow-xl);animation:fadeUp .55s ease both}
+.successIcon{font-size:3.5rem;margin-bottom:16px}
+.successTitle{font-size:1.6rem;font-weight:900;color:var(--text-h);margin-bottom:10px}
+.successDesc{font-size:.88rem;color:var(--text-muted);margin-bottom:28px}
+.successDetails{background:var(--surface-2);border-radius:var(--r-lg);padding:20px;margin-bottom:28px;text-align:start}
+.detailRow{display:flex;gap:12px;padding:8px 0;font-size:.88rem;color:var(--text-p);border-bottom:1px solid var(--border-light)}
+.detailRow:last-child{border-bottom:none}
+.successActions{display:flex;gap:12px}
+.viewApptBtn{flex:1;padding:13px;border-radius:var(--r-full);background:var(--primary);color:#fff;font-weight:700;font-size:.9rem;border:none;cursor:pointer;font-family:inherit;transition:var(--transition)}
+.viewApptBtn:hover{background:var(--primary-hover)}
+.homeBtn{flex:1;padding:13px;border-radius:var(--r-full);border:1.5px solid var(--border);background:transparent;color:var(--text-p);font-weight:700;font-size:.9rem;cursor:pointer;font-family:inherit;transition:var(--transition)}
+.homeBtn:hover{border-color:var(--primary);color:var(--primary)}

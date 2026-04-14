@@ -1,0 +1,29 @@
+.page{padding-bottom:60px}
+.hero{background:var(--hero-grad);padding:72px 0;text-align:center}
+.heroTitle{font-size:2.5rem;font-weight:900;color:#fff;margin-bottom:16px}
+.heroDesc{font-size:1rem;color:rgba(255,255,255,.75);max-width:500px;margin:0 auto 28px;line-height:1.7}
+.heroCta{display:inline-block;padding:14px 36px;border-radius:var(--r-full);background:#fff;color:var(--primary);font-weight:800;text-decoration:none;transition:var(--transition);box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.heroCta:hover{transform:translateY(-2px)}
+.statsSection{background:var(--surface);padding:48px 0;box-shadow:var(--shadow-sm)}
+.statsGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+@media(max-width:760px){.statsGrid{grid-template-columns:repeat(2,1fr)}}
+.statCard{text-align:center;padding:24px 12px;border-radius:var(--r-xl);background:var(--surface-2);border:1px solid var(--border)}
+.statNum{display:block;font-size:2rem;font-weight:900;color:var(--primary);margin-bottom:6px}
+.statLabel{font-size:.82rem;color:var(--text-muted);font-weight:600}
+.vmGrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:640px){.vmGrid{grid-template-columns:1fr}}
+.vmCard{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);padding:36px;position:relative;overflow:hidden;transition:var(--transition)}
+.vmCard:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.vmCard[data-type="vision"]{border-top:4px solid var(--primary)}
+.vmCard[data-type="mission"]{border-top:4px solid var(--accent)}
+.vmIcon{font-size:2.4rem;margin-bottom:16px}
+.vmTitle{font-size:1.2rem;font-weight:800;color:var(--text-h);margin-bottom:12px}
+.vmText{font-size:.9rem;color:var(--text-muted);line-height:1.7}
+.valuesSection{background:var(--bg-2);padding:80px 0}
+.secTitle{font-size:1.8rem;font-weight:800;color:var(--text-h);margin-bottom:36px;text-align:center}
+.valuesGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.valueCard{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);padding:28px 22px;text-align:center;transition:var(--transition)}
+.valueCard:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.valueIcon{display:block;font-size:2rem;margin-bottom:14px}
+.valueName{font-size:.98rem;font-weight:800;color:var(--text-h);margin-bottom:10px}
+.valueDesc{font-size:.82rem;color:var(--text-muted);line-height:1.6}

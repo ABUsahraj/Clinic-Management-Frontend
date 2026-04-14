@@ -1,0 +1,5 @@
+.slot { padding: 11px 4px; border: 1.5px solid var(--border); border-radius: var(--r-md); background: var(--surface-2); font-family: inherit; font-size: .82rem; font-weight: 600; color: var(--text-p); cursor: pointer; transition: var(--transition); text-align: center; position: relative; }
+.slot:hover:not(.booked) { border-color: var(--primary); color: var(--primary); background: var(--primary-pale); }
+.booked   { background: var(--surface-3); color: var(--text-muted); cursor: not-allowed; opacity: .6; text-decoration: line-through; }
+.selected { background: var(--primary) !important; border-color: var(--primary) !important; color: #fff !important; box-shadow: 0 2px 8px var(--primary-glow); }
+.x { position: absolute; top: 2px; inset-inline-end: 4px; font-size: .5rem; color: var(--danger); }

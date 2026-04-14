@@ -1,0 +1,28 @@
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--surface-2);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-full);
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn:hover { border-color: var(--primary); }
+
+.opt {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  transition: var(--transition);
+  font-family: 'Cairo', 'Inter', sans-serif;
+}
+
+.active { color: var(--primary); }
+
+.divider {
+  font-size: 0.7rem;
+  color: var(--border);
+}

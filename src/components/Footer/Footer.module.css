@@ -1,0 +1,18 @@
+.footer{background:var(--card-grad);color:#e8f0ff;padding:64px 0 0}
+.grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.5fr;gap:40px;padding-bottom:48px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}}
+.brand{}
+.desc{font-size:0.86rem;color:rgba(255,255,255,.6);margin-top:14px;line-height:1.7;max-width:260px}
+.socials{display:flex;gap:10px;margin-top:18px}
+.social{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.8);transition:var(--transition)}
+.social:hover{background:var(--accent);color:#fff}
+.col{display:flex;flex-direction:column;gap:10px}
+.colTitle{font-size:0.92rem;font-weight:800;color:#fff;margin-bottom:4px;letter-spacing:0.3px}
+.colLink{font-size:0.84rem;color:rgba(255,255,255,.6);cursor:pointer;transition:var(--transition);text-decoration:none}
+.colLink:hover{color:#fff}
+.contactRow{display:flex;gap:10px;font-size:0.84rem;color:rgba(255,255,255,.65);align-items:flex-start;gap:8px}
+.bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:0.8rem;color:rgba(255,255,255,.45)}
+.bottomLinks{display:flex;gap:20px}
+.bottomLinks a{color:rgba(255,255,255,.45);text-decoration:none;transition:var(--transition)}
+.bottomLinks a:hover{color:#fff}
